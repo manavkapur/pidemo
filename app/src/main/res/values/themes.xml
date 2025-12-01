@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PermissionDemo" parent="Theme.AppCompat.Light.NoActionBar"/>
+
+    <!-- Not used but needed in new projects -->
+</resources>
